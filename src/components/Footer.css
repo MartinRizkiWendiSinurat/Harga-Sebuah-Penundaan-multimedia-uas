@@ -1,0 +1,14 @@
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #050303;
+  font-family: Arial, sans-serif;
+}
+
+.anggota-list {
+  list-style-position: inside;
+  padding-left: 0;
+  margin-top: 10px;
+  text-align: left;
+  display: inline-block;
+}

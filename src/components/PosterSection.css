@@ -1,0 +1,39 @@
+.poster-section {
+  padding: 80px 40px;
+  background-color: #000;
+  text-align: center;
+}
+
+.poster-section__title {
+  color: #fff;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.poster-section__wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.poster-section__image {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+  transition: transform 0.3s ease;
+}
+
+.poster-section__image:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .poster-section {
+    padding: 60px 20px;
+  }
+
+  .poster-section__image {
+    max-width: 300px;
+  }
+}
